@@ -1,7 +1,7 @@
 // Alex Carter's profile data - the core content for the AI and display
 // Profile data - the core content for the AI and display
 
-export const sayemProfile = {
+export const alexcarter = {
   name: "Alex Carter",
   title: "AI Educator for Mid-Career Professionals",
   subtitle: "Helping 30-50 year olds stay competitive in the AI era",
